@@ -1,0 +1,7 @@
+sprint,sprint_start,story_points,tests_planned,tests_executed,passed,failed,blocked,defects,defects_per_story_point,defects_per_100_tests,pass_rate_pct,execution_rate_pct
+Sprint 1,2026-09-01,34,120,120,103,16,1,44,1.29,36.7,85.8,100.0
+Sprint 2,2026-09-15,38,160,154,134,16,4,43,1.13,27.9,87.0,96.2
+Sprint 3,2026-09-29,41,210,202,177,25,0,38,0.93,18.8,87.6,96.2
+Sprint 4,2026-10-13,36,250,250,229,20,1,30,0.83,12.0,91.6,100.0
+Sprint 5,2026-10-27,40,290,284,259,22,3,29,0.72,10.2,91.2,97.9
+Sprint 6,2026-11-10,33,320,315,299,14,2,35,1.06,11.1,94.9,98.4

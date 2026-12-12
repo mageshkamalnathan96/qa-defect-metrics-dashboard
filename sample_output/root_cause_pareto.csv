@@ -1,0 +1,8 @@
+root_cause,count,percent,cumulative_pct,vital_few
+Code logic,65,32.2,32.2,True
+Requirements gap,51,25.2,57.4,True
+Data issue,29,14.4,71.8,True
+Environment,19,9.4,81.2,True
+Integration,17,8.4,89.6,False
+Configuration,15,7.4,97.0,False
+Test data,6,3.0,100.0,False

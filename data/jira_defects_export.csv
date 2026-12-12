@@ -1,0 +1,220 @@
+Issue key,Issue Type,Summary,Status,Severity,Priority,Component/s,Sprint,Environment Found,Root Cause,Reopened Count,Created,Resolved
+APM-101,Bug,Dashboard total differs from detail,Done,Low,Low,Reporting,Sprint 1,UAT,Data issue,0,2026-09-07 02:23,2026-09-27 01:20
+APM-102,Bug,Vendor ID not populated from PDF,Done,Medium,Medium,Invoice Capture,Sprint 1,QA,Data issue,0,2026-09-08 06:32,2026-09-18 14:54
+APM-103,Bug,EFT file has wrong value date,Closed,High,High,Payments,Sprint 1,QA,Code logic,0,2026-09-08 03:11,2026-09-08 22:46
+APM-104,Bug,Payment run includes held invoice,Done,High,High,Payments,Sprint 1,QA,Configuration,0,2026-09-04 23:18,2026-09-05 19:26
+APM-105,Bug,Price tolerance not applied to negative variance,Done,High,High,Three-Way Match,Sprint 1,QA,Test data,0,2026-09-01 22:45,2026-09-06 12:13
+APM-106,Bug,Dashboard total differs from detail,Closed,Critical,Highest,Reporting,Sprint 1,QA,Data issue,0,2026-09-13 06:55,2026-09-14 13:48
+APM-107,Bug,Search by tax ID returns no results,Closed,High,High,Vendor Master,Sprint 1,QA,Code logic,0,2026-09-05 11:45,2026-09-11 02:23
+APM-108,Bug,Vendor ID not populated from PDF,Closed,Low,Low,Invoice Capture,Sprint 1,QA,Data issue,0,2026-09-08 13:12,2026-09-19 22:42
+APM-109,Bug,Line items missing on multi-page PDF,Closed,Medium,Medium,Invoice Capture,Sprint 1,QA,Code logic,0,2026-09-04 15:24,2026-09-15 20:05
+APM-110,Bug,Timeout when syncing vendors,Closed,Medium,Medium,ERP Integration,Sprint 1,QA,Requirements gap,0,2026-09-01 13:38,2026-09-04 02:31
+APM-111,Bug,Line items missing on multi-page PDF,Done,High,High,Invoice Capture,Sprint 1,QA,Integration,0,2026-09-01 05:01,2026-09-03 15:55
+APM-112,Bug,Vendor ID not populated from PDF,Closed,High,High,Invoice Capture,Sprint 1,UAT,Integration,0,2026-09-12 00:58,2026-09-13 20:42
+APM-113,Bug,EFT file has wrong value date,Closed,Medium,Medium,Payments,Sprint 1,QA,Integration,0,2026-09-01 12:32,2026-09-12 15:08
+APM-114,Bug,Duplicate payment not blocked,Closed,Medium,Medium,Payments,Sprint 1,QA,Code logic,0,2026-09-10 17:23,2026-09-12 10:43
+APM-115,Bug,GL posting fails for tax line,Closed,Low,Low,ERP Integration,Sprint 1,QA,Requirements gap,0,2026-09-06 13:18,2026-09-18 02:56
+APM-116,Bug,Timeout when syncing vendors,Closed,Low,Low,ERP Integration,Sprint 1,QA,Environment,0,2026-09-10 07:57,2026-09-24 14:30
+APM-117,Bug,Payment run includes held invoice,Closed,Low,Low,Payments,Sprint 1,QA,Requirements gap,0,2026-09-09 14:07,2026-09-21 17:10
+APM-118,Bug,Quantity check ignores earlier invoices,Closed,Critical,Highest,Three-Way Match,Sprint 1,PROD,Environment,0,2026-09-10 22:50,2026-09-11 12:33
+APM-119,Bug,Dashboard total differs from detail,Closed,Medium,Medium,Reporting,Sprint 1,UAT,Code logic,0,2026-09-12 15:45,2026-09-19 16:06
+APM-120,Bug,Vendor ID not populated from PDF,Done,High,High,Invoice Capture,Sprint 1,QA,Requirements gap,0,2026-09-06 14:51,2026-09-08 20:51
+APM-121,Bug,Delegation not respected during absence,Done,Medium,Medium,Approvals,Sprint 1,QA,Environment,1,2026-09-05 04:30,2026-09-09 17:07
+APM-122,Bug,Match fails when PO line has trailing spaces,Closed,High,High,Three-Way Match,Sprint 1,QA,Requirements gap,1,2026-09-07 23:57,2026-09-15 11:40
+APM-123,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 1,UAT,Code logic,0,2026-09-11 04:30,2026-09-14 06:58
+APM-124,Bug,Approval email has broken link,Done,Low,Low,Approvals,Sprint 1,UAT,Code logic,0,2026-09-10 14:26,2026-10-02 13:14
+APM-125,Bug,Invoice date read in wrong format,Closed,Medium,Medium,Invoice Capture,Sprint 1,QA,Code logic,2,2026-09-07 16:00,2026-09-17 14:21
+APM-126,Bug,EFT file has wrong value date,Done,Medium,Medium,Payments,Sprint 1,QA,Code logic,0,2026-09-05 18:45,2026-09-13 14:23
+APM-127,Bug,Inactive vendor selectable on invoice,Closed,High,High,Vendor Master,Sprint 1,UAT,Data issue,0,2026-09-11 18:10,2026-09-20 21:38
+APM-128,Bug,Upload fails for files over 5 MB,Closed,Medium,Medium,Invoice Capture,Sprint 1,QA,Requirements gap,0,2026-09-01 03:29,2026-09-07 02:28
+APM-129,Bug,Cost centre mapping missing for new entity,Done,Medium,Medium,ERP Integration,Sprint 1,PROD,Requirements gap,0,2026-09-03 03:34,2026-09-13 01:27
+APM-130,Bug,Approval email has broken link,Closed,High,High,Approvals,Sprint 1,UAT,Code logic,0,2026-09-01 02:10,2026-09-04 12:08
+APM-131,Bug,GL posting fails for tax line,Done,High,High,ERP Integration,Sprint 1,UAT,Test data,0,2026-09-11 18:39,2026-09-17 04:12
+APM-132,Bug,Delegation not respected during absence,Done,Low,Low,Approvals,Sprint 1,QA,Requirements gap,0,2026-09-13 06:50,2026-10-03 06:09
+APM-133,Bug,Search by tax ID returns no results,Closed,Medium,Medium,Vendor Master,Sprint 1,QA,Configuration,0,2026-09-11 22:09,2026-09-13 14:18
+APM-134,Bug,Line items missing on multi-page PDF,Closed,High,High,Invoice Capture,Sprint 1,QA,Requirements gap,1,2026-09-10 18:26,2026-09-18 16:34
+APM-135,Bug,Approver can approve own invoice,Done,Low,Low,Approvals,Sprint 1,QA,Code logic,0,2026-09-03 05:14,2026-09-16 00:24
+APM-136,Bug,Invoice date read in wrong format,Done,Medium,Medium,Invoice Capture,Sprint 1,QA,Requirements gap,0,2026-09-07 17:14,2026-09-16 05:23
+APM-137,Bug,Vendor ID not populated from PDF,Done,Low,Low,Invoice Capture,Sprint 1,QA,Environment,0,2026-09-14 08:33,2026-09-21 15:41
+APM-138,Bug,Aging report bucket off by one day,Closed,Medium,Medium,Reporting,Sprint 1,QA,Code logic,1,2026-09-07 15:44,2026-09-16 21:39
+APM-139,Bug,Duplicate payment not blocked,Closed,Low,Low,Payments,Sprint 1,QA,Configuration,0,2026-09-11 12:29,2026-09-13 23:58
+APM-140,Bug,Price tolerance not applied to negative variance,Done,Medium,Medium,Three-Way Match,Sprint 1,QA,Requirements gap,0,2026-09-08 20:38,2026-09-18 19:19
+APM-141,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 1,QA,Environment,0,2026-09-03 18:10,2026-09-11 09:16
+APM-142,Bug,Payment run includes held invoice,Closed,Medium,Medium,Payments,Sprint 1,QA,Code logic,0,2026-09-09 03:24,2026-09-19 11:51
+APM-143,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 1,QA,Requirements gap,0,2026-09-02 07:25,2026-09-12 01:08
+APM-144,Bug,Remittance shows wrong total,Closed,Critical,Highest,Payments,Sprint 1,QA,Integration,0,2026-09-10 05:05,2026-09-12 10:13
+APM-145,Bug,Line items missing on multi-page PDF,Closed,Critical,Highest,Invoice Capture,Sprint 2,QA,Integration,0,2026-09-21 22:48,2026-09-23 10:40
+APM-146,Bug,Timeout when syncing vendors,Closed,Low,Low,ERP Integration,Sprint 2,QA,Requirements gap,0,2026-09-15 20:04,2026-10-07 19:37
+APM-147,Bug,Delegation not respected during absence,Done,Medium,Medium,Approvals,Sprint 2,QA,Configuration,0,2026-09-15 04:17,2026-09-23 12:57
+APM-148,Bug,Partial receipt not considered,Done,High,High,Three-Way Match,Sprint 2,QA,Requirements gap,0,2026-09-21 22:04,2026-09-22 12:01
+APM-149,Bug,GL posting fails for tax line,Done,Low,Low,ERP Integration,Sprint 2,QA,Environment,0,2026-09-27 07:15,2026-10-14 22:27
+APM-150,Bug,Export to Excel drops currency column,Closed,Medium,Medium,Reporting,Sprint 2,UAT,Requirements gap,0,2026-09-25 07:56,2026-09-30 14:10
+APM-151,Bug,Line items missing on multi-page PDF,Closed,Medium,Medium,Invoice Capture,Sprint 2,QA,Data issue,0,2026-09-23 10:10,2026-09-26 20:40
+APM-152,Bug,Payment run includes held invoice,Closed,Medium,Medium,Payments,Sprint 2,QA,Data issue,0,2026-09-28 11:57,2026-10-06 05:48
+APM-153,Bug,Bank change not audited,Closed,High,High,Vendor Master,Sprint 2,QA,Environment,0,2026-09-15 16:20,2026-09-17 05:12
+APM-154,Bug,Approval routed to wrong level at limit,Closed,Medium,Medium,Approvals,Sprint 2,PROD,Requirements gap,0,2026-09-22 16:01,2026-10-04 02:47
+APM-155,Bug,Timeout when syncing vendors,Done,Medium,Medium,ERP Integration,Sprint 2,PROD,Code logic,0,2026-09-26 13:14,2026-10-03 05:48
+APM-156,Bug,Price tolerance not applied to negative variance,Closed,Medium,Medium,Three-Way Match,Sprint 2,QA,Code logic,0,2026-09-21 12:34,2026-09-25 08:32
+APM-157,Bug,Match fails when PO line has trailing spaces,Closed,Critical,Highest,Three-Way Match,Sprint 2,QA,Code logic,0,2026-09-25 04:30,2026-09-26 07:21
+APM-158,Bug,GL posting fails for tax line,Done,Medium,Medium,ERP Integration,Sprint 2,QA,Test data,1,2026-09-28 03:18,2026-10-05 14:06
+APM-159,Bug,Aging report bucket off by one day,Closed,Medium,Medium,Reporting,Sprint 2,QA,Requirements gap,0,2026-09-23 10:15,2026-09-29 05:05
+APM-160,Bug,Upload fails for files over 5 MB,Closed,Medium,Medium,Invoice Capture,Sprint 2,QA,Configuration,0,2026-09-23 15:13,2026-10-01 19:05
+APM-161,Bug,Match fails when PO line has trailing spaces,Closed,High,High,Three-Way Match,Sprint 2,UAT,Configuration,0,2026-09-25 14:06,2026-09-29 09:36
+APM-162,Bug,Upload fails for files over 5 MB,Closed,High,High,Invoice Capture,Sprint 2,PROD,Requirements gap,0,2026-09-27 08:41,2026-10-05 14:44
+APM-163,Bug,EFT file has wrong value date,Closed,High,High,Payments,Sprint 2,QA,Requirements gap,0,2026-09-15 23:29,2026-09-16 22:28
+APM-164,Bug,Vendor ID not populated from PDF,Closed,Medium,Medium,Invoice Capture,Sprint 2,UAT,Requirements gap,0,2026-09-26 07:41,2026-09-29 04:04
+APM-165,Bug,Quantity check ignores earlier invoices,Closed,Low,Low,Three-Way Match,Sprint 2,QA,Data issue,0,2026-09-23 19:47,2026-10-16 14:19
+APM-166,Bug,Duplicate payment not blocked,Done,Medium,Medium,Payments,Sprint 2,QA,Integration,0,2026-09-22 08:08,2026-09-27 20:59
+APM-167,Bug,Upload fails for files over 5 MB,Closed,Medium,Medium,Invoice Capture,Sprint 2,UAT,Integration,0,2026-09-23 03:36,2026-10-01 10:46
+APM-168,Bug,Vendor ID not populated from PDF,Closed,Medium,Medium,Invoice Capture,Sprint 2,QA,Requirements gap,0,2026-09-27 05:38,2026-10-01 14:53
+APM-169,Bug,GL posting fails for tax line,Closed,Medium,Medium,ERP Integration,Sprint 2,QA,Requirements gap,0,2026-09-28 01:33,2026-10-06 17:27
+APM-170,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 2,QA,Code logic,0,2026-09-22 14:40,2026-10-01 23:32
+APM-171,Bug,Approval email has broken link,Closed,Low,Low,Approvals,Sprint 2,UAT,Code logic,0,2026-09-17 23:40,2026-09-21 04:46
+APM-172,Bug,Approval routed to wrong level at limit,Closed,Low,Low,Approvals,Sprint 2,QA,Configuration,0,2026-09-16 02:27,2026-10-03 13:56
+APM-173,Bug,Duplicate payment not blocked,Closed,High,High,Payments,Sprint 2,QA,Data issue,0,2026-09-25 07:58,2026-09-28 14:18
+APM-174,Bug,Approval routed to wrong level at limit,Closed,Medium,Medium,Approvals,Sprint 2,UAT,Integration,0,2026-09-24 13:26,2026-10-05 04:00
+APM-175,Bug,Export to Excel drops currency column,Done,Low,Low,Reporting,Sprint 2,PROD,Environment,0,2026-09-23 15:26,2026-10-06 15:28
+APM-176,Bug,Price tolerance not applied to negative variance,Closed,High,High,Three-Way Match,Sprint 2,QA,Requirements gap,0,2026-09-24 05:38,2026-09-26 10:27
+APM-177,Bug,Inactive vendor selectable on invoice,Done,Medium,Medium,Vendor Master,Sprint 2,QA,Code logic,0,2026-09-27 09:59,2026-10-07 23:51
+APM-178,Bug,Vendor ID not populated from PDF,Closed,Medium,Medium,Invoice Capture,Sprint 2,QA,Code logic,0,2026-09-23 02:24,2026-09-29 01:19
+APM-179,Bug,Search by tax ID returns no results,Closed,Medium,Medium,Vendor Master,Sprint 2,QA,Requirements gap,0,2026-09-26 00:44,2026-10-02 01:34
+APM-180,Bug,GL posting fails for tax line,Closed,Medium,Medium,ERP Integration,Sprint 2,QA,Data issue,0,2026-09-15 16:06,2026-09-26 14:52
+APM-181,Bug,Quantity check ignores earlier invoices,Closed,Critical,Highest,Three-Way Match,Sprint 2,QA,Code logic,0,2026-09-20 00:23,2026-09-21 23:44
+APM-182,Bug,Partial receipt not considered,Closed,High,High,Three-Way Match,Sprint 2,UAT,Data issue,0,2026-09-21 23:13,2026-09-25 20:14
+APM-183,Bug,Vendor ID not populated from PDF,Closed,High,High,Invoice Capture,Sprint 2,UAT,Data issue,0,2026-09-17 00:17,2026-09-18 04:37
+APM-184,Bug,Vendor ID not populated from PDF,Closed,Low,Low,Invoice Capture,Sprint 2,QA,Code logic,0,2026-09-21 19:56,2026-09-24 05:31
+APM-185,Bug,Approval email has broken link,Closed,Medium,Medium,Approvals,Sprint 2,QA,Data issue,0,2026-09-26 05:34,2026-09-30 12:02
+APM-186,Bug,Vendor ID not populated from PDF,Closed,High,High,Invoice Capture,Sprint 2,QA,Code logic,0,2026-09-24 00:19,2026-09-28 02:17
+APM-187,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 2,QA,Code logic,2,2026-09-22 14:46,2026-10-10 07:22
+APM-188,Bug,Cost centre mapping missing for new entity,Done,Low,Low,ERP Integration,Sprint 3,PROD,Code logic,0,2026-10-09 04:35,2026-10-31 01:25
+APM-189,Bug,Partial receipt not considered,Closed,High,High,Three-Way Match,Sprint 3,QA,Data issue,0,2026-10-07 15:27,2026-10-10 12:18
+APM-190,Bug,Payment run includes held invoice,Closed,High,High,Payments,Sprint 3,QA,Requirements gap,0,2026-10-10 07:09,2026-10-16 02:59
+APM-191,Bug,Bank change not audited,Done,Medium,Medium,Vendor Master,Sprint 3,UAT,Code logic,0,2026-10-11 12:18,2026-10-13 23:21
+APM-192,Bug,Match fails when PO line has trailing spaces,Closed,Critical,Highest,Three-Way Match,Sprint 3,QA,Code logic,0,2026-10-08 10:45,2026-10-10 19:27
+APM-193,Bug,Match fails when PO line has trailing spaces,Closed,Medium,Medium,Three-Way Match,Sprint 3,QA,Configuration,0,2026-10-04 02:20,2026-10-10 10:42
+APM-194,Bug,Cost centre mapping missing for new entity,Closed,Medium,Medium,ERP Integration,Sprint 3,QA,Environment,2,2026-10-05 18:08,2026-10-14 08:56
+APM-195,Bug,Duplicate payment not blocked,Closed,High,High,Payments,Sprint 3,QA,Requirements gap,0,2026-10-02 07:15,2026-10-05 20:34
+APM-196,Bug,Line items missing on multi-page PDF,Closed,Low,Low,Invoice Capture,Sprint 3,QA,Environment,0,2026-10-11 04:54,2026-10-24 14:48
+APM-197,Bug,Cost centre mapping missing for new entity,Closed,Low,Low,ERP Integration,Sprint 3,QA,Requirements gap,0,2026-09-30 15:44,2026-10-19 23:21
+APM-198,Bug,Upload fails for files over 5 MB,Closed,Medium,Medium,Invoice Capture,Sprint 3,UAT,Configuration,1,2026-10-05 03:12,2026-10-15 08:45
+APM-199,Bug,Aging report bucket off by one day,Closed,Low,Low,Reporting,Sprint 3,QA,Requirements gap,0,2026-10-07 15:27,2026-10-25 16:10
+APM-200,Bug,Line items missing on multi-page PDF,Closed,Medium,Medium,Invoice Capture,Sprint 3,QA,Requirements gap,0,2026-09-30 18:35,2026-10-04 08:07
+APM-201,Bug,Approval email has broken link,Closed,High,High,Approvals,Sprint 3,QA,Integration,0,2026-10-11 02:31,2026-10-16 10:40
+APM-202,Bug,Approval email has broken link,Done,Low,Low,Approvals,Sprint 3,QA,Environment,1,2026-10-10 03:20,2026-10-19 14:29
+APM-203,Bug,Price tolerance not applied to negative variance,Closed,Critical,Highest,Three-Way Match,Sprint 3,UAT,Code logic,0,2026-10-11 03:38,2026-10-12 23:44
+APM-204,Bug,Dashboard total differs from detail,Closed,High,High,Reporting,Sprint 3,UAT,Requirements gap,0,2026-10-12 03:06,2026-10-16 23:07
+APM-205,Bug,Partial receipt not considered,Closed,High,High,Three-Way Match,Sprint 3,UAT,Data issue,0,2026-10-12 01:08,2026-10-16 01:48
+APM-206,Bug,Approval routed to wrong level at limit,Done,High,High,Approvals,Sprint 3,QA,Code logic,0,2026-10-06 00:21,2026-10-07 04:53
+APM-207,Bug,Inactive vendor selectable on invoice,Closed,Critical,Highest,Vendor Master,Sprint 3,QA,Code logic,0,2026-10-04 22:48,2026-10-06 04:41
+APM-208,Bug,Delegation not respected during absence,Closed,Medium,Medium,Approvals,Sprint 3,QA,Integration,0,2026-09-30 22:24,2026-10-10 02:07
+APM-209,Bug,Remittance shows wrong total,Closed,Critical,Highest,Payments,Sprint 3,QA,Code logic,0,2026-10-10 14:22,2026-10-14 02:24
+APM-210,Bug,Timeout when syncing vendors,Closed,Critical,Highest,ERP Integration,Sprint 3,QA,Data issue,0,2026-10-08 19:09,2026-10-09 18:07
+APM-211,Bug,Cost centre mapping missing for new entity,Closed,Medium,Medium,ERP Integration,Sprint 3,QA,Code logic,0,2026-10-02 00:19,2026-10-06 05:44
+APM-212,Bug,Remittance shows wrong total,Closed,Low,Low,Payments,Sprint 3,QA,Data issue,0,2026-10-07 22:29,2026-10-28 12:14
+APM-213,Bug,Price tolerance not applied to negative variance,Closed,Medium,Medium,Three-Way Match,Sprint 3,QA,Data issue,0,2026-10-12 06:30,2026-10-17 21:28
+APM-214,Bug,Price tolerance not applied to negative variance,Closed,High,High,Three-Way Match,Sprint 3,UAT,Code logic,0,2026-09-30 04:14,2026-10-02 04:30
+APM-215,Bug,GL posting fails for tax line,Closed,Low,Low,ERP Integration,Sprint 3,QA,Requirements gap,1,2026-10-05 05:34,2026-10-25 23:51
+APM-216,Bug,Remittance shows wrong total,Closed,Medium,Medium,Payments,Sprint 3,QA,Code logic,0,2026-10-09 13:41,2026-10-15 23:54
+APM-217,Bug,Approval email has broken link,Closed,Medium,Medium,Approvals,Sprint 3,QA,Code logic,0,2026-10-02 10:59,2026-10-10 23:27
+APM-218,Bug,Vendor ID not populated from PDF,Done,Low,Low,Invoice Capture,Sprint 3,QA,Requirements gap,0,2026-10-05 01:16,2026-10-25 13:07
+APM-219,Bug,Search by tax ID returns no results,Closed,Low,Low,Vendor Master,Sprint 3,QA,Code logic,0,2026-09-30 13:01,2026-10-06 06:51
+APM-220,Bug,Partial receipt not considered,Closed,Critical,Highest,Three-Way Match,Sprint 3,QA,Requirements gap,0,2026-10-07 09:16,2026-10-08 18:57
+APM-221,Bug,Price tolerance not applied to negative variance,Closed,Medium,Medium,Three-Way Match,Sprint 3,QA,Code logic,0,2026-10-07 01:04,2026-10-12 19:36
+APM-222,Bug,Search by tax ID returns no results,Done,Medium,Medium,Vendor Master,Sprint 3,QA,Code logic,0,2026-10-09 01:15,2026-10-15 12:42
+APM-223,Bug,Match fails when PO line has trailing spaces,Closed,Medium,Medium,Three-Way Match,Sprint 3,QA,Code logic,0,2026-09-30 00:46,2026-10-01 09:25
+APM-224,Bug,Approver can approve own invoice,Closed,High,High,Approvals,Sprint 3,QA,Requirements gap,2,2026-10-11 14:06,2026-10-20 21:42
+APM-225,Bug,EFT file has wrong value date,Done,Critical,Highest,Payments,Sprint 3,QA,Environment,0,2026-10-08 09:04,2026-10-10 11:50
+APM-226,Bug,Quantity check ignores earlier invoices,Closed,Low,Low,Three-Way Match,Sprint 4,QA,Code logic,0,2026-10-17 16:33,2026-10-23 13:06
+APM-227,Bug,Approval email has broken link,Done,Medium,Medium,Approvals,Sprint 4,QA,Code logic,0,2026-10-26 09:50,2026-11-03 12:59
+APM-228,Bug,Duplicate payment not blocked,Closed,Medium,Medium,Payments,Sprint 4,QA,Code logic,0,2026-10-13 06:00,2026-10-16 03:53
+APM-229,Bug,Vendor ID not populated from PDF,Closed,Medium,Medium,Invoice Capture,Sprint 4,UAT,Requirements gap,0,2026-10-14 20:25,2026-10-18 09:07
+APM-230,Bug,Aging report bucket off by one day,Done,Medium,Medium,Reporting,Sprint 4,QA,Code logic,0,2026-10-24 20:41,2026-11-01 21:20
+APM-231,Bug,Delegation not respected during absence,Closed,High,High,Approvals,Sprint 4,QA,Configuration,0,2026-10-18 13:03,2026-10-21 13:56
+APM-232,Bug,Remittance shows wrong total,Closed,High,High,Payments,Sprint 4,QA,Code logic,0,2026-10-16 18:49,2026-10-21 01:29
+APM-233,Bug,Price tolerance not applied to negative variance,Closed,Medium,Medium,Three-Way Match,Sprint 4,QA,Environment,0,2026-10-24 10:49,2026-11-02 07:05
+APM-234,Bug,Vendor ID not populated from PDF,Closed,Medium,Medium,Invoice Capture,Sprint 4,QA,Code logic,0,2026-10-25 21:27,2026-11-05 00:17
+APM-235,Bug,Delegation not respected during absence,Closed,Medium,Medium,Approvals,Sprint 4,PROD,Data issue,1,2026-10-16 20:11,2026-10-27 00:49
+APM-236,Bug,Price tolerance not applied to negative variance,Closed,High,High,Three-Way Match,Sprint 4,QA,Environment,0,2026-10-18 16:49,2026-10-20 00:00
+APM-237,Bug,Upload fails for files over 5 MB,Closed,Low,Low,Invoice Capture,Sprint 4,UAT,Code logic,0,2026-10-16 16:07,2026-10-26 14:13
+APM-238,Bug,Upload fails for files over 5 MB,Done,Medium,Medium,Invoice Capture,Sprint 4,QA,Test data,0,2026-10-17 00:19,2026-10-26 13:44
+APM-239,Bug,Price tolerance not applied to negative variance,Done,Medium,Medium,Three-Way Match,Sprint 4,PROD,Code logic,0,2026-10-23 09:57,2026-10-31 00:02
+APM-240,Bug,Export to Excel drops currency column,Closed,Low,Low,Reporting,Sprint 4,QA,Requirements gap,0,2026-10-25 06:42,2026-10-28 01:56
+APM-241,Bug,GL posting fails for tax line,Done,High,High,ERP Integration,Sprint 4,QA,Code logic,0,2026-10-16 02:01,2026-10-20 04:33
+APM-242,Bug,Approval routed to wrong level at limit,Closed,Medium,Medium,Approvals,Sprint 4,QA,Integration,1,2026-10-21 10:18,2026-10-30 15:37
+APM-243,Bug,Match fails when PO line has trailing spaces,Done,Medium,Medium,Three-Way Match,Sprint 4,QA,Requirements gap,0,2026-10-22 06:26,2026-11-02 09:20
+APM-244,Bug,Price tolerance not applied to negative variance,Closed,Low,Low,Three-Way Match,Sprint 4,QA,Test data,0,2026-10-16 04:47,2026-10-23 10:26
+APM-245,Bug,Export to Excel drops currency column,Done,Low,Low,Reporting,Sprint 4,QA,Code logic,0,2026-10-24 11:03,2026-11-06 05:17
+APM-246,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 4,UAT,Code logic,0,2026-10-18 07:05,2026-10-26 19:30
+APM-247,Bug,Inactive vendor selectable on invoice,Closed,Low,Low,Vendor Master,Sprint 4,UAT,Code logic,0,2026-10-20 15:51,2026-10-31 11:50
+APM-248,Bug,Match fails when PO line has trailing spaces,Closed,Medium,Medium,Three-Way Match,Sprint 4,QA,Data issue,1,2026-10-15 11:49,2026-10-21 12:26
+APM-249,Bug,Price tolerance not applied to negative variance,Closed,Medium,Medium,Three-Way Match,Sprint 4,QA,Code logic,0,2026-10-25 14:24,2026-11-12 19:30
+APM-250,Bug,Match fails when PO line has trailing spaces,Closed,Medium,Medium,Three-Way Match,Sprint 4,UAT,Code logic,0,2026-10-18 11:04,2026-10-28 23:04
+APM-251,Bug,Approver can approve own invoice,Done,Low,Low,Approvals,Sprint 4,QA,Requirements gap,0,2026-10-16 00:28,2026-11-02 04:17
+APM-252,Bug,Aging report bucket off by one day,Closed,High,High,Reporting,Sprint 4,QA,Code logic,0,2026-10-14 10:42,2026-10-19 21:27
+APM-253,Bug,Upload fails for files over 5 MB,Closed,Medium,Medium,Invoice Capture,Sprint 4,QA,Requirements gap,0,2026-10-21 10:35,2026-10-25 07:38
+APM-254,Bug,Vendor ID not populated from PDF,Closed,Critical,Highest,Invoice Capture,Sprint 4,UAT,Requirements gap,0,2026-10-22 01:09,2026-10-22 08:33
+APM-255,Bug,Partial receipt not considered,Closed,Low,Low,Three-Way Match,Sprint 4,QA,Environment,0,2026-10-13 18:40,2026-10-27 08:09
+APM-256,Bug,Cost centre mapping missing for new entity,Closed,Medium,Medium,ERP Integration,Sprint 5,UAT,Code logic,0,2026-11-05 18:53,2026-11-10 08:11
+APM-257,Bug,Partial receipt not considered,Closed,Low,Low,Three-Way Match,Sprint 5,QA,Configuration,1,2026-11-02 22:36,2026-11-06 04:57
+APM-258,Bug,Bank change not audited,Done,Medium,Medium,Vendor Master,Sprint 5,UAT,Integration,0,2026-11-07 04:09,2026-11-16 05:37
+APM-259,Bug,Match fails when PO line has trailing spaces,Closed,Low,Low,Three-Way Match,Sprint 5,QA,Data issue,0,2026-10-27 03:04,2026-11-01 02:01
+APM-260,Bug,Approver can approve own invoice,Closed,Medium,Medium,Approvals,Sprint 5,QA,Code logic,0,2026-11-04 19:40,2026-11-12 01:24
+APM-261,Bug,Invoice date read in wrong format,Closed,Medium,Medium,Invoice Capture,Sprint 5,QA,Requirements gap,0,2026-10-31 16:34,2026-11-03 07:47
+APM-262,Bug,Invoice date read in wrong format,Closed,High,High,Invoice Capture,Sprint 5,PROD,Data issue,0,2026-11-07 08:06,2026-11-14 14:17
+APM-263,Bug,Quantity check ignores earlier invoices,Closed,Medium,Medium,Three-Way Match,Sprint 5,PROD,Environment,0,2026-11-02 17:46,2026-11-11 22:26
+APM-264,Bug,Partial receipt not considered,Closed,High,High,Three-Way Match,Sprint 5,QA,Data issue,0,2026-11-09 08:35,2026-11-10 15:25
+APM-265,Bug,Quantity check ignores earlier invoices,Done,Medium,Medium,Three-Way Match,Sprint 5,QA,Data issue,0,2026-11-01 17:22,2026-11-12 21:38
+APM-266,Bug,Quantity check ignores earlier invoices,Done,Medium,Medium,Three-Way Match,Sprint 5,QA,Code logic,0,2026-11-04 02:36,2026-11-11 02:57
+APM-267,Bug,Vendor ID not populated from PDF,Closed,Critical,Highest,Invoice Capture,Sprint 5,QA,Test data,0,2026-11-03 05:58,2026-11-04 05:43
+APM-268,Bug,Price tolerance not applied to negative variance,Closed,Low,Low,Three-Way Match,Sprint 5,QA,Configuration,0,2026-11-09 08:46,2026-11-21 16:17
+APM-269,Bug,Approver can approve own invoice,Done,Low,Low,Approvals,Sprint 5,QA,Requirements gap,0,2026-11-07 17:54,2026-11-24 16:34
+APM-270,Bug,Aging report bucket off by one day,Done,High,High,Reporting,Sprint 5,QA,Code logic,0,2026-11-04 16:33,2026-11-05 13:54
+APM-271,Bug,Approval routed to wrong level at limit,Closed,Critical,Highest,Approvals,Sprint 5,UAT,Code logic,0,2026-11-09 03:09,2026-11-09 13:40
+APM-272,Bug,Timeout when syncing vendors,Done,Low,Low,ERP Integration,Sprint 5,QA,Code logic,0,2026-10-30 21:28,2026-11-10 15:09
+APM-273,Bug,Timeout when syncing vendors,Done,High,High,ERP Integration,Sprint 5,QA,Code logic,0,2026-11-07 20:00,2026-11-12 04:33
+APM-274,Bug,Partial receipt not considered,Closed,Medium,Medium,Three-Way Match,Sprint 5,QA,Data issue,0,2026-10-30 18:14,2026-11-07 02:13
+APM-275,Bug,Approver can approve own invoice,Closed,High,High,Approvals,Sprint 5,QA,Configuration,0,2026-11-08 16:53,2026-11-12 10:29
+APM-276,Bug,Match fails when PO line has trailing spaces,Done,Medium,Medium,Three-Way Match,Sprint 5,QA,Requirements gap,0,2026-10-28 23:23,2026-11-05 14:27
+APM-277,Bug,Approval routed to wrong level at limit,Closed,Low,Low,Approvals,Sprint 5,QA,Data issue,0,2026-11-05 11:58,2026-11-12 10:26
+APM-278,Bug,Delegation not respected during absence,Done,Low,Low,Approvals,Sprint 5,QA,Code logic,0,2026-11-06 00:49,2026-11-20 15:51
+APM-279,Bug,Delegation not respected during absence,Closed,Low,Low,Approvals,Sprint 5,QA,Requirements gap,0,2026-11-05 09:09,2026-11-21 11:52
+APM-280,Bug,Price tolerance not applied to negative variance,Closed,High,High,Three-Way Match,Sprint 5,UAT,Configuration,0,2026-11-06 09:09,2026-11-07 10:26
+APM-281,Bug,Vendor ID not populated from PDF,Closed,Critical,Highest,Invoice Capture,Sprint 5,QA,Code logic,0,2026-11-05 09:55,2026-11-07 19:01
+APM-282,Bug,Vendor ID not populated from PDF,Done,Medium,Medium,Invoice Capture,Sprint 5,QA,Integration,0,2026-11-04 19:13,2026-11-06 10:34
+APM-283,Bug,Remittance shows wrong total,Closed,Medium,Medium,Payments,Sprint 5,PROD,Requirements gap,0,2026-10-27 21:33,2026-11-02 18:02
+APM-284,Bug,Dashboard total differs from detail,Closed,Medium,Medium,Reporting,Sprint 5,QA,Integration,0,2026-11-06 17:27,2026-11-07 18:22
+APM-285,Bug,Bank change not audited,In Progress,High,High,Vendor Master,Sprint 6,QA,,0,2026-11-10 05:07,
+APM-286,Bug,Approval routed to wrong level at limit,Closed,Medium,Medium,Approvals,Sprint 6,QA,Requirements gap,0,2026-11-20 15:42,2026-11-24 19:42
+APM-287,Bug,Quantity check ignores earlier invoices,Open,Medium,Medium,Three-Way Match,Sprint 6,QA,,0,2026-11-17 23:24,
+APM-288,Bug,Vendor ID not populated from PDF,Closed,Low,Low,Invoice Capture,Sprint 6,UAT,Integration,0,2026-11-16 19:13,2026-11-21 19:46
+APM-289,Bug,Match fails when PO line has trailing spaces,Done,Low,Low,Three-Way Match,Sprint 6,QA,Environment,0,2026-11-19 22:52,2026-11-29 20:39
+APM-290,Bug,Delegation not respected during absence,Done,Low,Low,Approvals,Sprint 6,UAT,Environment,0,2026-11-15 06:17,2026-11-23 13:13
+APM-291,Bug,Upload fails for files over 5 MB,Ready for Retest,Low,Low,Invoice Capture,Sprint 6,QA,,0,2026-11-11 20:40,
+APM-292,Bug,Price tolerance not applied to negative variance,Open,Medium,Medium,Three-Way Match,Sprint 6,QA,,0,2026-11-11 03:21,
+APM-293,Bug,Match fails when PO line has trailing spaces,Closed,Medium,Medium,Three-Way Match,Sprint 6,QA,Requirements gap,0,2026-11-15 03:49,2026-11-19 13:08
+APM-294,Bug,GL posting fails for tax line,Closed,Medium,Medium,ERP Integration,Sprint 6,QA,Requirements gap,0,2026-11-19 21:32,2026-11-24 19:38
+APM-295,Bug,Payment run includes held invoice,Closed,Medium,Medium,Payments,Sprint 6,QA,Integration,0,2026-11-18 05:22,2026-11-25 09:55
+APM-296,Bug,Invoice date read in wrong format,Closed,Medium,Medium,Invoice Capture,Sprint 6,UAT,Requirements gap,0,2026-11-22 17:46,2026-11-30 12:51
+APM-297,Bug,Price tolerance not applied to negative variance,Done,High,High,Three-Way Match,Sprint 6,QA,Requirements gap,0,2026-11-12 00:23,2026-11-13 08:13
+APM-298,Bug,Vendor ID not populated from PDF,Done,High,High,Invoice Capture,Sprint 6,QA,Code logic,0,2026-11-19 16:31,2026-11-23 11:00
+APM-299,Bug,Payment run includes held invoice,Done,Low,Low,Payments,Sprint 6,UAT,Requirements gap,0,2026-11-12 07:53,2026-11-16 01:56
+APM-300,Bug,Timeout when syncing vendors,Done,Medium,Medium,ERP Integration,Sprint 6,UAT,Data issue,0,2026-11-22 21:55,2026-11-27 15:37
+APM-301,Bug,Payment run includes held invoice,In Progress,High,High,Payments,Sprint 6,UAT,,1,2026-11-11 07:25,
+APM-302,Bug,Timeout when syncing vendors,Ready for Retest,Low,Low,ERP Integration,Sprint 6,QA,,0,2026-11-19 11:44,
+APM-303,Bug,Vendor ID not populated from PDF,Ready for Retest,Low,Low,Invoice Capture,Sprint 6,QA,,0,2026-11-17 21:48,
+APM-304,Bug,Approver can approve own invoice,In Progress,Medium,Medium,Approvals,Sprint 6,QA,,0,2026-11-20 09:45,
+APM-305,Bug,EFT file has wrong value date,Open,Medium,Medium,Payments,Sprint 6,QA,,0,2026-11-10 14:37,
+APM-306,Bug,GL posting fails for tax line,Ready for Retest,High,High,ERP Integration,Sprint 6,QA,,0,2026-11-15 14:03,
+APM-307,Bug,Duplicate payment not blocked,Done,Medium,Medium,Payments,Sprint 6,QA,Integration,0,2026-11-23 09:52,2026-11-28 02:33
+APM-308,Bug,Upload fails for files over 5 MB,Closed,Low,Low,Invoice Capture,Sprint 6,QA,Data issue,0,2026-11-12 16:33,2026-11-25 22:11
+APM-309,Bug,Match fails when PO line has trailing spaces,Open,Low,Low,Three-Way Match,Sprint 6,QA,,0,2026-11-13 22:14,
+APM-310,Bug,Upload fails for files over 5 MB,In Progress,Medium,Medium,Invoice Capture,Sprint 6,QA,,0,2026-11-13 22:56,
+APM-311,Bug,Cost centre mapping missing for new entity,Closed,High,High,ERP Integration,Sprint 6,QA,Configuration,0,2026-11-21 02:18,2026-11-24 11:33
+APM-312,Bug,EFT file has wrong value date,Done,Medium,Medium,Payments,Sprint 6,QA,Data issue,0,2026-11-14 03:17,2026-11-19 14:55
+APM-313,Bug,Match fails when PO line has trailing spaces,Closed,High,High,Three-Way Match,Sprint 6,QA,Environment,0,2026-11-13 15:42,2026-11-18 00:08
+APM-314,Bug,Line items missing on multi-page PDF,Closed,Medium,Medium,Invoice Capture,Sprint 6,QA,Code logic,0,2026-11-23 08:22,2026-11-27 14:19
+APM-315,Bug,Remittance shows wrong total,Ready for Retest,Low,Low,Payments,Sprint 6,QA,,0,2026-11-21 13:07,
+APM-316,Bug,Invoice date read in wrong format,Open,Medium,Medium,Invoice Capture,Sprint 6,QA,,0,2026-11-22 11:47,
+APM-317,Bug,Remittance shows wrong total,In Progress,Critical,Highest,Payments,Sprint 6,PROD,,0,2026-11-22 03:07,
+APM-318,Bug,Cost centre mapping missing for new entity,Ready for Retest,Low,Low,ERP Integration,Sprint 6,UAT,,0,2026-11-21 14:11,
+APM-319,Bug,Duplicate payment not blocked,In Progress,Low,Low,Payments,Sprint 6,QA,,1,2026-11-12 06:55,

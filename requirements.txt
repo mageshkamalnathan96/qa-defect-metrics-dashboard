@@ -1,0 +1,6 @@
+pandas>=2.2
+matplotlib>=3.8
+streamlit>=1.40
+altair>=5.0
+requests>=2.31
+pytest>=8.0

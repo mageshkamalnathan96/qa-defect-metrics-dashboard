@@ -1,0 +1,7 @@
+metric,label,value,target,status
+defect_leakage_pct,Defect leakage to production (%),5.9,5,AMBER
+defect_removal_efficiency_pct,Defect removal efficiency (%),94.1,95,AMBER
+reopen_rate_pct,Reopen rate (%),8.2,5,AMBER
+sla_compliance_pct,Resolution SLA compliance (%),80.7,90,AMBER
+open_critical,Open critical defects,1.0,0,AMBER
+latest_pass_rate_pct,Latest sprint test pass rate (%),94.9,95,AMBER

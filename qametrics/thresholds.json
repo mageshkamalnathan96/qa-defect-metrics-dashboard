@@ -1,0 +1,8 @@
+{
+  "defect_leakage_pct": {"label": "Defect leakage to production (%)", "direction": "lower_is_better", "green": 5, "amber": 10},
+  "defect_removal_efficiency_pct": {"label": "Defect removal efficiency (%)", "direction": "higher_is_better", "green": 95, "amber": 90},
+  "reopen_rate_pct": {"label": "Reopen rate (%)", "direction": "lower_is_better", "green": 5, "amber": 10},
+  "sla_compliance_pct": {"label": "Resolution SLA compliance (%)", "direction": "higher_is_better", "green": 90, "amber": 80},
+  "open_critical": {"label": "Open critical defects", "direction": "lower_is_better", "green": 0, "amber": 1},
+  "latest_pass_rate_pct": {"label": "Latest sprint test pass rate (%)", "direction": "higher_is_better", "green": 95, "amber": 90}
+}

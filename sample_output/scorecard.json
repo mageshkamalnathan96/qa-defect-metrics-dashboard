@@ -1,0 +1,44 @@
+[
+  {
+    "metric": "defect_leakage_pct",
+    "label": "Defect leakage to production (%)",
+    "value": 5.9,
+    "target": 5,
+    "status": "AMBER"
+  },
+  {
+    "metric": "defect_removal_efficiency_pct",
+    "label": "Defect removal efficiency (%)",
+    "value": 94.1,
+    "target": 95,
+    "status": "AMBER"
+  },
+  {
+    "metric": "reopen_rate_pct",
+    "label": "Reopen rate (%)",
+    "value": 8.2,
+    "target": 5,
+    "status": "AMBER"
+  },
+  {
+    "metric": "sla_compliance_pct",
+    "label": "Resolution SLA compliance (%)",
+    "value": 80.7,
+    "target": 90,
+    "status": "AMBER"
+  },
+  {
+    "metric": "open_critical",
+    "label": "Open critical defects",
+    "value": 1.0,
+    "target": 0,
+    "status": "AMBER"
+  },
+  {
+    "metric": "latest_pass_rate_pct",
+    "label": "Latest sprint test pass rate (%)",
+    "value": 94.9,
+    "target": 95,
+    "status": "AMBER"
+  }
+]
