@@ -1,6 +1,6 @@
 # QA Defect Metrics Dashboard & Weekly Quality Report
 
-![CI](https://github.com/YOUR-GITHUB-USERNAME/qa-defect-metrics-dashboard/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/mageshkamalnathan96/qa-defect-metrics-dashboard/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-blue) ![Streamlit](https://img.shields.io/badge/dashboard-Streamlit-FF4B4B)
 ![Jira](https://img.shields.io/badge/data-Jira-0052CC) ![pytest](https://img.shields.io/badge/tests-41%20passing-brightgreen)
 
